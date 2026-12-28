@@ -1,9 +1,9 @@
 ## Hi there! I'm Amina. 
-I’m a third-year Computer Science student at UC Irvine interested in AI product management and technical product roles. I enjoy combining product thinking, user-centered design, and software development to build responsible AI tools that solve meaningful problems.
+I’m a Computer Science student at UC Irvine interested in AI product management and technical product roles. I enjoy combining product thinking, user-centered design, and software development to build responsible AI tools that solve meaningful problems.
 
 ## Featured Projects
 
-### KnowledgeHub AI
+### LogLens AI
 An enterprise knowledge-management platform designed to help users securely search documents, retrieve relevant information, and receive grounded AI responses.
 
 ### RetiScan
